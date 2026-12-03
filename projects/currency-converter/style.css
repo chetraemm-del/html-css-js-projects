@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: lightyellow;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+.container{
+    background-color:darkcyan ;
+    color: white;
+    padding:30px 13px;
+    border-radius: 5px;
+    text-align: center;
+}
+.currency-container{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.currency-container select{
+    padding: 10px;
+}
+.currency-container input{
+    border: 0;
+    background-color: transparent;
+    text-align: right;
+    font-size: 25px;
+    color: white;
+}
+.exchange-rate{
+    font-size: 16px;
+    font-weight: 600;
+}
+select:focus, input:focus{
+    outline: none;
+}
