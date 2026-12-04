@@ -35,4 +35,3 @@ These projects are created for learning and practicing frontend web development,
 
 ---
 
-**Author:** Chetra
